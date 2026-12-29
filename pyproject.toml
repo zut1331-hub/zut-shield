@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zut-shield"
+version = "1.0.0"
+description = "Zero-dependency Python client for ZUT AI Security: prompt-injection filter and package verifier."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["ai", "security", "prompt-injection", "mcp", "llm", "zut"]
+
+[project.urls]
+Homepage = "https://zutonline.com"
