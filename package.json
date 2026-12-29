@@ -1,0 +1,10 @@
+{
+  "name": "zut-shield",
+  "version": "1.0.0",
+  "description": "Zero-dependency client for ZUT AI Security: prompt-injection filter and package hallucination verifier.",
+  "main": "index.js",
+  "type": "module",
+  "keywords": ["ai", "security", "prompt-injection", "mcp", "llm", "zut"],
+  "homepage": "https://zutonline.com",
+  "license": "MIT"
+}
